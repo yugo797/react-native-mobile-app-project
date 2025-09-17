@@ -1,0 +1,63 @@
+# Python/Django
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+db.sqlite3
+*.sqlite3
+.env
+*.env
+backend/backend/.env
+
+# Django media/static (if not versioned)
+backend/media/
+backend/static/
+
+# Node/React Native
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/frontend/.expo/
+.expo/
+.expo-shared/
+frontend/.bundle/
+frontend/.vscode/
+frontend/.DS_Store
+frontend/.env
+frontend/.env.*
+frontend/coverage/
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/.turbo/
+frontend/.parcel-cache/
+frontend/.cache/
+frontend/.expo/
+frontend/.expo-shared/
+frontend/ios/build/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/android/.cxx/
+frontend/android/.idea/
+frontend/ios/Pods/
+frontend/ios/Podfile.lock
+frontend/.prettierrc.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+*.lcov
+
+# Misc
+*.log

@@ -1,0 +1,1 @@
+C:\Users\milic\prjct\frontend\android\app\build\intermediates\cxx\Debug\i2f163ej\obj\arm64-v8a
